@@ -29,4 +29,4 @@ Os materiais representam uma proposta didática que ainda poderá ser submetida 
 
 ## Acesso aos materiais
 
-Consulte a pasta `roteiros/` para acessar os três documentos em PDF.
+Consulte a pasta `Roteiros` para acessar os três documentos em PDF.
